@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed">#3F51B5</color>
+    <color name="surface">#F6F7FB</color>
+    <color name="surface_alt">#E8ECF7</color>
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#D8DDEB</color>
+    <color name="success">#2E7D32</color>
+    <color name="warning">#F9A825</color>
+    <color name="danger">#C62828</color>
+    <color name="primary_flight">#283593</color>
+</resources>

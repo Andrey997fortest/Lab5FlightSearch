@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ЛР 5 · Поиск рейсов</string>
+    <string name="search_screen_title">Поиск рейсов</string>
+    <string name="search_screen_subtitle">Ищите аэропорты по IATA-коду или названию. Пустой ввод показывает избранные маршруты.</string>
+    <string name="search_hint">Введите код или название аэропорта</string>
+    <string name="button_find">Найти</string>
+    <string name="results_title">Результаты</string>
+    <string name="empty_favorites">Сохранённых маршрутов пока нет. Начните вводить аэропорт и добавьте направление в избранное.</string>
+    <string name="empty_search_results">По текущему запросу ничего не найдено.</string>
+    <string name="button_save">Сохранить маршрут</string>
+    <string name="button_remove_saved">Убрать из избранного</string>
+    <string name="route_title">%1$s → %2$s</string>
+    <string name="favorite_route_only_codes">Маршрут из списка избранного</string>
+</resources>
