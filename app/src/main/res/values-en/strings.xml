@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab 5 · Flight Search</string>
+    <string name="search_screen_title">Flight Search</string>
+    <string name="search_screen_subtitle">Find airports by IATA code or by name. Empty input shows favorite routes.</string>
+    <string name="search_hint">Enter airport code or name</string>
+    <string name="button_find">Find</string>
+    <string name="results_title">Results</string>
+    <string name="empty_favorites">No saved routes yet. Start typing an airport to build a route and save it.</string>
+    <string name="empty_search_results">Nothing matched the current query.</string>
+    <string name="button_save">Save route</string>
+    <string name="button_remove_saved">Remove from saved</string>
+    <string name="route_title">%1$s → %2$s</string>
+    <string name="favorite_route_only_codes">Saved route from favorites list</string>
+</resources>
